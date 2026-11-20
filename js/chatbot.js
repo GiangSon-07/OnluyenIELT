@@ -1,0 +1,1 @@
+window.IELTData=window.IELTData||{};window.IELTData.chatbot={demo:true,notice:'Trợ lý hiện đang ở chế độ demo. Để dùng AI thật, cần triển khai API backend an toàn; không đặt API key trong trình duyệt.'};

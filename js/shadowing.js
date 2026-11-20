@@ -1,0 +1,1 @@
+window.IELTData=window.IELTData||{};window.IELTData.shadowing={title:'At the local café',level:'A2',transcript:'Good morning. Could I have a cup of tea and a cheese sandwich, please? Certainly. Would you like anything else? No, that’s all, thank you.'};

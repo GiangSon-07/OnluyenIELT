@@ -1,0 +1,1 @@
+window.IELTData=window.IELTData||{};window.IELTData.writingPrompts=[{type:'Paragraph Writing',prompt:'Some people prefer to study alone, while others learn better in a group. What is your preference and why?'},{type:'IELTS Writing Task 2',prompt:'Some people think public transport should be free in cities. To what extent do you agree or disagree? Give reasons and examples.'}];
