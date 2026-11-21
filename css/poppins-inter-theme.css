@@ -1,0 +1,308 @@
+/* Final Poppins + Inter pastel-blue theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
+
+:root {
+  --blue: #4aa3df;
+  --blue2: #78c1e8;
+  --blue-strong: #328bd0;
+  --blue-soft: #eaf5fc;
+  --navy: #244b68;
+  --teal: #69b6a5;
+  --ink: #304858;
+  --muted: #728895;
+  --line: #ddebf3;
+  --surface: #ffffff;
+  --bg: #edf7fc;
+  --bg-pastel: #e8f4fb;
+  --soft: #f2f8fb;
+  --shadow: 0 10px 28px rgba(53, 113, 145, .08);
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+}
+
+body,
+body.dark {
+  background: var(--bg-pastel) !important;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+body.dark {
+  --ink: #304858;
+  --navy: #244b68;
+  --muted: #728895;
+  --line: #ddebf3;
+  --surface: #ffffff;
+  --bg: #edf7fc;
+  --soft: #f2f8fb;
+  --shadow: 0 10px 28px rgba(53, 113, 145, .08);
+}
+
+.sidebar,
+body.dark .sidebar {
+  background: #ffffff;
+  border-right-color: var(--line);
+}
+
+.brand,
+.page-heading h1,
+.welcome h1,
+.section-title h2,
+.skill-card h3,
+.continue-info h3,
+.goal-card h3,
+.panel h2,
+.panel h3,
+.lesson-card h3,
+.word-card h3,
+.modal h2,
+.stat-card b,
+.timer,
+.game-timer {
+  font-family: var(--font-heading);
+}
+
+.brand { font-size: 17px; }
+.brand small { font-family: var(--font-body); }
+
+.topbar,
+body.dark .topbar {
+  background: rgba(232, 244, 251, .96);
+  border-bottom-color: var(--line);
+}
+
+.search-box,
+body.dark .search-box {
+  background: #ffffff;
+  border-color: var(--line);
+}
+
+.search-box input,
+.form-control,
+.chat-form input,
+.writing-area {
+  font-family: var(--font-body);
+}
+
+.nav-link {
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.nav-link.active,
+body.dark .nav-link.active {
+  background: var(--blue-soft);
+  color: var(--blue-strong);
+  box-shadow: inset 3px 0 var(--blue);
+}
+
+.nav-link:hover,
+body.dark .nav-link:hover {
+  background: #eff7fb;
+  color: var(--navy);
+}
+
+.brand-mark,
+.button,
+.chat-launcher,
+.chat-form button {
+  background: var(--blue);
+  color: #ffffff;
+  box-shadow: 0 7px 16px rgba(74, 163, 223, .16);
+}
+
+.button:hover,
+.chat-launcher:hover,
+.chat-form button:hover {
+  background: var(--blue-strong);
+}
+
+.button.secondary {
+  background: #ffffff;
+  color: var(--navy);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+
+.button.teal {
+  background: var(--teal);
+  box-shadow: none;
+}
+
+.button.danger {
+  background: #fff1ed;
+  color: #a85f52;
+  box-shadow: none;
+}
+
+.main-area {
+  background: var(--bg-pastel);
+}
+
+.page-content,
+.page-heading,
+.section-title,
+.card,
+.panel,
+.skill-card,
+.continue-card,
+.goal-card,
+.stat-card,
+.lesson-card,
+.word-card,
+.chat-panel,
+.modal {
+  font-family: var(--font-body);
+}
+
+.page-heading h1,
+.welcome h1 {
+  color: var(--navy);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.card,
+.panel,
+.lesson-card,
+.word-card,
+body.dark .card,
+body.dark .panel,
+body.dark .lesson-card,
+body.dark .word-card {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.welcome,
+body.dark .welcome {
+  background: linear-gradient(115deg, #f5fbff 0%, #edf7fc 55%, #e9f8f5 100%);
+  border: 1px solid #d5e8f3;
+}
+
+.welcome h1 {
+  font-size: clamp(29px, 3vw, 40px);
+}
+
+.welcome p,
+.page-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.welcome-art,
+.lesson-art,
+.skill-icon {
+  color: var(--blue-strong);
+  background: var(--blue-soft);
+}
+
+.progress-line {
+  background: #edf4f7;
+}
+
+.progress-line i {
+  background: var(--blue);
+}
+
+.skill-card:nth-child(2) .skill-icon,
+.skill-card:nth-child(2) .progress-line i {
+  background: #eeedfb;
+  color: #7773b8;
+}
+
+.skill-card:nth-child(3) .skill-icon,
+.skill-card:nth-child(3) .progress-line i {
+  background: #edf8f4;
+  color: #61a68f;
+}
+
+.skill-card:nth-child(4) .skill-icon,
+.skill-card:nth-child(4) .progress-line i {
+  background: #fff4df;
+  color: #c7954d;
+}
+
+.pill.active,
+.pill:hover {
+  border-color: #badcf0;
+  background: var(--blue-soft);
+  color: var(--blue-strong);
+}
+
+.answer-option.selected,
+.match-tile.selected {
+  border-color: #b8daf0;
+  background: #edf7fd;
+  color: var(--blue-strong);
+}
+
+.answer-option.correct,
+.match-tile.done,
+.feedback {
+  border-color: #bee2d4;
+  background: #edf8f3;
+  color: #4d876f;
+}
+
+.answer-option.wrong,
+.feedback.error {
+  border-color: #f0d2c7;
+  background: #fff3ed;
+  color: #9e6254;
+}
+
+.transcript,
+.reading-text,
+.course-transcript,
+body.dark .transcript,
+body.dark .reading-text,
+body.dark .course-transcript {
+  background: #f3f9fc;
+  color: #526d7b;
+}
+
+.badge,
+.letter-chip {
+  background: var(--blue-soft);
+  color: var(--blue-strong);
+}
+
+.chat-panel,
+body.dark .chat-panel,
+.modal,
+body.dark .modal {
+  background: #ffffff;
+  border-color: var(--line);
+}
+
+.chat-avatar {
+  background: var(--blue-soft);
+  color: var(--blue-strong);
+}
+
+.message.user {
+  background: #edf7fd;
+  color: #34759a;
+}
+
+.toast {
+  background: var(--navy);
+}
+
+@media (max-width: 1100px) {
+  :root { --sidebar-width: 260px; }
+}
+
+@media (max-width: 760px) {
+  :root { --sidebar-width: 272px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
