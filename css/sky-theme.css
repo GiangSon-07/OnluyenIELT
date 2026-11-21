@@ -1,0 +1,83 @@
+/* Bright sky-and-ice theme: loaded after style.css so the app's original layout remains intact. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&family=Nunito:wght@600;700;800;900&display=swap');
+
+:root {
+  --blue: #45a8e8;
+  --blue2: #73c5f2;
+  --blue-strong: #258fd1;
+  --navy: #274c68;
+  --teal: #58b8ad;
+  --purple: #8584d8;
+  --orange: #eab96b;
+  --green: #67b78d;
+  --red: #df8d83;
+  --ink: #30495c;
+  --muted: #788e9d;
+  --line: #e0edf3;
+  --surface: #ffffff;
+  --bg: #f3faff;
+  --soft: #eaf5fb;
+  --shadow: 0 12px 32px rgba(48, 113, 150, .09);
+  --radius: 18px;
+  --font-body: 'Nunito Sans', sans-serif;
+  --font-heading: 'Nunito', sans-serif;
+}
+
+body, body.dark { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; }
+body.dark { --ink:#30495c; --navy:#274c68; --muted:#788e9d; --line:#e0edf3; --surface:#fff; --bg:#f3faff; --soft:#eaf5fb; --shadow:0 12px 32px rgba(48,113,150,.09); }
+body.dark .sidebar, body.dark .topbar, body.dark .card, body.dark .panel, body.dark .modal, body.dark .chat-panel, body.dark .form-control, body.dark .answer-option, body.dark .match-tile, body.dark .word-card { background:var(--surface); color:var(--ink); border-color:var(--line); }
+body.dark .topbar { background:rgba(243,250,255,.94); }
+body.dark .welcome { background:linear-gradient(115deg,#e8f6ff,#f3faff 54%,#eaf8f4); border-color:#d5eaf5; }
+body.dark .transcript, body.dark .reading-text, body.dark .course-transcript { background:#f0f8fc; color:#4f6979; }
+body.dark .nav-link:hover, body.dark .icon-btn:hover { background:#eaf5fb; }
+
+.sidebar { background:#fff; border-color:#e4eff4; }
+.brand { font-family:var(--font-heading); font-size:18px; }
+.brand-mark { background:linear-gradient(145deg,#69c7f1,#438fdf); box-shadow:0 7px 17px rgba(69,168,232,.23); }
+.nav-link { font-size:14px; }
+.nav-link.active { background:#e7f5ff; color:#238dce; box-shadow:inset 3px 0 #48afe9; }
+.nav-link:hover { background:#f0f8fc; color:#315d79; }
+.streak-card { background:#fff8e9; border-color:#f5e8c9; }
+.topbar { background:rgba(243,250,255,.95); border-color:#e1edf3; }
+.search-box { border-color:#dcebf2; box-shadow:0 2px 8px rgba(48,113,150,.035); }
+.xp-pill { background:#fff4d8; color:#96722d; }
+.page-content { font-family:var(--font-body); }
+.page-heading h1, .welcome h1 { font-family:var(--font-heading); color:#244b67; }
+.page-heading h1 { font-size:clamp(27px,2.4vw,35px); }
+.page-heading p, .welcome p { font-size:14px; }
+.card { border-color:#e0edf3; box-shadow:0 5px 18px rgba(48,113,150,.055); }
+.welcome { border:1px solid #d5eaf5; background:linear-gradient(115deg,#e8f6ff 0%,#f3faff 53%,#eaf8f4 100%); }
+.welcome::after { border-color:rgba(69,168,232,.12); }
+.welcome-art { background:rgba(255,255,255,.77); color:#48a9e3; }
+.button, .chat-launcher, .chat-form button { background:#45a8e8; color:#fff; box-shadow:0 6px 15px rgba(69,168,232,.18); }
+.button:hover, .chat-launcher:hover, .chat-form button:hover { background:#258fd1; }
+.button.teal { background:#58b8ad; }
+.button.teal:hover { background:#429f94; }
+.button.secondary { border-color:#dcebf2; background:#fff; color:#315c77; }
+.pill.active, .pill:hover { border-color:#b9e1f4; background:#e7f5ff; color:#258fd1; }
+.skill-card:nth-child(1) .skill-icon { background:#e7f5ff; color:#45a8e8; }
+.skill-card:nth-child(2) .skill-icon { background:#f1efff; color:#8584d8; }
+.skill-card:nth-child(3) .skill-icon { background:#e9f8f2; color:#58a991; }
+.skill-card:nth-child(4) .skill-icon { background:#fff3e5; color:#d59a50; }
+.skill-card:nth-child(1) .progress-line i { background:#55b6eb; }
+.skill-card:nth-child(2) .progress-line i { background:#9692e3; }
+.skill-card:nth-child(3) .progress-line i { background:#68baa0; }
+.skill-card:nth-child(4) .progress-line i { background:#e8b866; }
+.lesson-art { background:#e8f6ff; color:#43a5df; }
+.goal-item .goal-emoji { background:#edf6fb; }
+.challenge-card { background:#fff7e7; border-color:#f3e5c7; }
+.progress-line { background:#eaf2f6; }
+.transcript, .reading-text, .course-transcript { background:#f0f8fc; color:#4e6979; }
+.answer-option.selected, .match-tile.selected { border-color:#b9e1f4; background:#eaf6ff; color:#288fc9; }
+.answer-option.correct, .match-tile.done, .feedback { border-color:#bfe3d2; background:#edf8f2; color:#4c8b70; }
+.answer-option.wrong, .feedback.error { border-color:#f0d4c8; background:#fff2ec; color:#a66a58; }
+.badge, .letter-chip { background:#eaf6ff; color:#318fca; }
+.chat-avatar { background:#e8f6ff; color:#45a8e8; }
+.chat-panel { border-color:#deebf1; }
+.message.user { background:#e8f5ff; color:#356f95; }
+.form-control, .chat-form input { border-color:#dcebf2; }
+.toast { background:#315b75; }
+
+@media (max-width:1100px) { :root { --sidebar-width:260px; } }
+@media (max-width:760px) { :root { --sidebar-width:272px; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; scroll-behavior:auto !important; } }
