@@ -1,0 +1,20 @@
+/* Pastel-blue page canvas; cards stay white for clear contrast. */
+body, body.dark {
+  background-color: #e8f4ff !important;
+}
+
+.main-area {
+  background-color: #e8f4ff;
+}
+
+.topbar,
+body.dark .topbar {
+  background: rgba(232, 244, 255, .94);
+  border-bottom-color: #d7e9f5;
+}
+
+@media (max-width: 760px) {
+  .page-content {
+    background: #e8f4ff;
+  }
+}
