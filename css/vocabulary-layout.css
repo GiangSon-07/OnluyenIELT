@@ -1,0 +1,67 @@
+/* Vocabulary layout and working skill-selection navigation. */
+.word-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.word-card {
+  display: grid;
+  grid-template-columns: minmax(110px, 1fr) minmax(82px, .7fr) minmax(100px, .85fr) minmax(150px, 1.25fr) minmax(120px, 1fr) minmax(210px, auto);
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  padding: 20px 22px;
+}
+
+.word-card > * { min-width: 0; overflow-wrap: anywhere; }
+.word-card h3 { margin-top: 0; }
+.word-card p { margin: 0; }
+.word-card .badge { white-space: normal; }
+.word-card > div:last-child {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+}
+.word-card button {
+  width: auto;
+  min-width: 74px;
+  min-height: 38px;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid #3997d5;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #55b3ec, #388fd1);
+  color: #fff;
+  font: 600 12px/1.35 'Poppins', sans-serif;
+  white-space: nowrap;
+}
+.word-card button:hover { background: #287cbe; }
+
+/* Small screens: keep the word and actions legible without squeezing columns. */
+@media (max-width: 1100px) {
+  .word-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 14px 18px;
+  }
+  .word-card > div:last-child { grid-column: 1 / -1; justify-content: flex-start; }
+}
+@media (max-width: 560px) {
+  .word-card { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 16px; }
+  .word-card > div:last-child { grid-column: auto; }
+  .word-card button { min-width: 0; }
+}
+
+/* Dedicated, accessible picker for the four skills. */
+.skill-picker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.skill-picker-card { display: flex; align-items: center; gap: 15px; min-height: 118px; padding: 20px; border: 1px solid #dcebf2; border-radius: 18px; background: #fff; box-shadow: 0 7px 22px rgba(53,113,145,.07); text-align: left; cursor: pointer; }
+.skill-picker-card:hover { border-color: #9ed5f0; box-shadow: 0 10px 24px rgba(53,113,145,.12); transform: translateY(-2px); }
+.skill-picker-icon { width: 52px; height: 52px; display: grid; flex: 0 0 auto; place-items: center; border-radius: 16px; background: #eaf5fc; font-size: 26px; }
+.skill-picker-card strong { display: block; color: #244b68; font: 700 17px 'Poppins', sans-serif; }
+.skill-picker-card small { display: block; margin-top: 4px; color: #728895; font: 400 12px/1.5 'Poppins', sans-serif; }
+.skill-picker-arrow { margin-left: auto; color: #328bd0; font-size: 21px; }
+@media (max-width: 620px) { .skill-picker { grid-template-columns: 1fr; } }
