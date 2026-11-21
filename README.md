@@ -1,31 +1,31 @@
 # Ôn Luyện IELT
 
-Website học tiếng Anh tương tác viết bằng HTML, CSS và Vanilla JavaScript, không dùng frontend framework. Nội dung học trong dự án là ví dụ tự biên soạn, không phải đề thi IELTS chính thức.
+Website học tiếng Anh tương tác viết bằng HTML, CSS và Vanilla JavaScript, không dùng frontend framework. Toàn bộ bài luyện trong dự án là nội dung tự biên soạn, không phải đề thi IELTS chính thức.
 
 ## Mở website
 
-- Mở `index.html` trực tiếp bằng trình duyệt hiện đại, hoặc chạy server tĩnh trong thư mục dự án, ví dụ `python -m http.server 8000`, rồi truy cập `http://localhost:8000`.
-- Microphone và một số API trình duyệt thường cần HTTPS hoặc localhost. Google Fonts cần kết nối mạng; website vẫn dùng font hệ thống khi ngoại tuyến.
+- Mở thư mục dự án trong VS Code và dùng Live Server, hoặc chạy `python -m http.server 8000`, rồi truy cập `http://localhost:8000`.
+- Microphone và API giọng nói cần HTTPS hoặc localhost. Một số tài nguyên ngoài yêu cầu Internet.
 
-## Chức năng hiện có
+## Bài học và nội dung
 
-- SPA điều hướng không tải lại; dashboard, 4 kỹ năng, từ vựng, shadowing, dictation, mini-games, mock test, tiến độ, leaderboard cục bộ và cài đặt sáng/tối.
-- LocalStorage lưu hồ sơ demo (không lưu mật khẩu), từ đã lưu/đã thuộc, câu trả lời, bản nháp, kết quả bài luyện, mục tiêu và lịch sử hoạt động. Có thể xóa dữ liệu trong Cài đặt.
-- Listening/Shadowing dùng Speech Synthesis của trình duyệt để đọc nội dung mẫu (không có file audio được cung cấp). Speaking/Shadowing ghi âm qua MediaRecorder khi được cấp quyền; nhận dạng giọng nói dùng Web Speech API nếu trình duyệt hỗ trợ.
-- Leaderboard chỉ là dữ liệu cục bộ trên thiết bị hiện tại; các dòng mẫu được ghi nhãn. Không có đồng bộ người dùng/backend.
-- Chatbot và gợi ý Writing là demo cơ bản; AI thật, xác thực thực tế, đồng bộ/leaderboard toàn hệ thống cần backend/API. Không có AI chấm phát âm hoặc chấm bài.
+- Có sáu bài Listening, sáu Reading, sáu Speaking và sáu Writing mẫu, chia cấp độ/chủ đề; trang bài học lọc theo trình độ và lưu tiến độ bằng LocalStorage.
+- Bài đọc, câu hỏi, lời giải, prompts và từ vựng được tự viết cho dự án, không sao chép đề IELTS có bản quyền.
+- Từ vựng mẫu được mở rộng trong `js/vocabulary.js`.
+- Hình minh họa SVG nằm ở `assets/images/`.
+- Tài liệu nguồn/giấy phép của mẫu âm thanh bên ngoài và giới hạn sử dụng ghi ở `assets/audio/README.md`. Một audio Commons được stream từ nguồn gốc; không được đóng gói vào repo. Các bài khác có thể dùng giọng Speech Synthesis tại trình duyệt.
 
-## Chỉnh sửa và bổ sung nội dung
+## Tệp chính
 
-- Bài học mẫu: `js/listening.js`, `js/reading.js`, `js/speaking.js`, `js/writing.js`, `js/shadowing.js`, `js/dictation.js`.
-- Từ vựng mẫu: `js/vocabulary.js`; thêm từ theo cấu trúc object đã có, gồm `word`, `ipa`, `pos`, `meaning`, `example`, `synonyms`, `antonyms`, `topic`.
-- Giao diện: `index.html` và `css/style.css`; điều hướng, tương tác, tính điểm và lưu trữ: `js/app.js` và `js/storage.js`.
-- Khi chỉnh nội dung, giữ nguyên các thuộc tính cấu trúc để ứng dụng đọc đúng dữ liệu. Tránh lưu thông tin nhạy cảm hoặc mật khẩu trong LocalStorage.
+- Bài học và dữ liệu: `js/listening.js`, `js/reading.js`, `js/speaking.js`, `js/writing.js`, `js/vocabulary.js`.
+- Hiển thị thư viện bài học: `js/course-library.js`.
+- Logic ứng dụng và lưu trữ: `js/app.js`, `js/storage.js`.
+- Giao diện: `css/style.css`; bố cục thư viện khóa học: `css/course-library.css`.
 
 ## Kiểm tra nhanh
 
-1. Mở Home, đổi qua từng mục sidebar và thử tìm kiếm.
-2. Làm Listening/Reading rồi xem giải thích; thêm từ vào sổ từ và đánh dấu đã thuộc.
-3. Nhập đoạn Writing và lưu nháp; thử shadowing/dictation và mini game.
-4. Đổi theme, mục tiêu, tải lại trang để kiểm tra lưu trữ; thử reset demo khi cần.
-5. Cho phép microphone trên localhost/HTTPS để kiểm tra ghi âm. API giọng nói phụ thuộc trình duyệt.
+1. Mở Listening/Reading/Speaking/Writing từ menu hoặc “Luyện 4 kỹ năng”; thử lọc cấp độ và mở từng bài.
+2. Hoàn thành câu hỏi Listening/Reading để xem giải thích và cập nhật tiến độ.
+3. Thử ghi âm Speaking (cần quyền microphone), lưu Writing, lưu từ vựng và tải lại trang.
+4. Với audio bên ngoài, cần Internet; nếu nguồn không khả dụng, nút Speech Synthesis đọc transcript (các browser voices phụ thuộc thiết bị).
+5. Xác thực thật, AI thật, leaderboard toàn hệ thống và đồng bộ nhiều thiết bị cần backend, hiện chưa có.
