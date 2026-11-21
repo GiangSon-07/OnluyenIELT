@@ -1,0 +1,81 @@
+/* Rounded sky-blue controls and consistent Poppins typography. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --font-body: 'Poppins', sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+}
+
+html, body, body.dark, body button, body input, body textarea, body select, body label, body p, body a, body small, body span, body b, body strong {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+button.button,
+a.button,
+.skill-card button,
+.continue-card button,
+.welcome button,
+button[type='submit'],
+button[data-action='start'],
+button[data-action='continue'] {
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1px solid #3997d5 !important;
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, #55b3ec, #388fd1) !important;
+  color: #fff !important;
+  box-shadow: 0 5px 13px rgba(56, 143, 209, .18) !important;
+  font: 600 13px/1.35 'Poppins', sans-serif !important;
+  transition: background .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+
+button.button:hover,
+a.button:hover,
+.skill-card button:hover,
+.continue-card button:hover,
+.welcome button:hover,
+button[type='submit']:hover,
+button[data-action='start']:hover,
+button[data-action='continue']:hover {
+  background: linear-gradient(135deg, #399cdd, #287cbe) !important;
+  box-shadow: 0 7px 17px rgba(56, 143, 209, .25) !important;
+  transform: translateY(-1px);
+}
+
+button.button:active,
+.skill-card button:active,
+.continue-card button:active,
+.welcome button:active,
+button[type='submit']:active {
+  transform: translateY(0);
+}
+
+/* Keep icon-only controls, navigation, and filter chips in their own visual styles. */
+button.icon-btn,
+button.nav-link,
+button.pill,
+.course-filters button,
+button.mobile-menu {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Decorative art must never sit above or intercept a real control. */
+.welcome::before,
+.welcome::after,
+.welcome-art {
+  pointer-events: none;
+}
+.welcome .button,
+.welcome button,
+.skill-card button,
+.continue-card button {
+  position: relative;
+  z-index: 2;
+}
+
+/* Make interactive targets consistently clickable and keyboard-visible. */
+button, a, [role='button'] { touch-action: manipulation; }
+button:focus-visible, a:focus-visible, [role='button']:focus-visible {
+  outline: 3px solid rgba(56, 143, 209, .32) !important;
+  outline-offset: 3px;
+}
